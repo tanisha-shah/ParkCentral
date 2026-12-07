@@ -120,12 +120,4 @@ The primary objective of ParkCentral is to demonstrate how Object-Oriented Progr
 
 By combining inheritance, polymorphism, abstraction, dynamic memory allocation, pointers, and file handling, the project provides practical experience in designing software around real-world entities and operations.
 
-## 👩‍💻 Developed By
-
-**Tanisha Shah**
-
-B.Tech Computer Science and Engineering
-
----
-
 *ParkCentral — Simplifying Parking Management Through C++.*
