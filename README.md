@@ -83,7 +83,7 @@ A common `Booking` base class defines the `calculateCost()` function, which is o
 3. Compile the source file:
 
    ```bash
-   g++ main.cpp -o parking_system
+   g++ smart_parking.cpp -o parking_system
    ```
 
 4. Run the application:
@@ -97,8 +97,6 @@ A common `Booking` base class defines the `calculateCost()` function, which is o
    ```bash
    ./parking_system
    ```
-
-*Note: Replace `main.cpp` with the actual name of your main source file if it differs.*
 
 ## 📁 Data Storage
 
